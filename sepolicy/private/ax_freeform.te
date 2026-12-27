@@ -1,0 +1,7 @@
+# AxFreeForm
+type ax_freeform_service, system_api_service, system_server_service, service_manager_type;
+
+add_service(system_server, ax_freeform_service)
+allow platform_app ax_freeform_service:service_manager find;
+allow priv_app ax_freeform_service:service_manager find;
+allow system_app ax_freeform_service:service_manager find;

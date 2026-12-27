@@ -8,7 +8,7 @@ PRODUCT_PACKAGES += \
     AxThemeStore \
     AxPcMode \
     AxSandbox \
-    EdgeLauncher \
+    AxFreeForm \
     GameSpace \
     OmniJaws \
     ColumbusService \
